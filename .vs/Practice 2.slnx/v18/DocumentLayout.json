@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\divya\\Downloads\\Practice 2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|c:\\users\\divya\\downloads\\practice 2\\practice 2\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|solutionrelative:practice 2\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|c:\\users\\divya\\downloads\\practice 2\\practice 2\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|solutionrelative:practice 2\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|c:\\users\\divya\\downloads\\practice 2\\practice 2\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|solutionrelative:practice 2\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|c:\\users\\divya\\downloads\\practice 2\\practice 2\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|solutionrelative:practice 2\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|c:\\users\\divya\\downloads\\practice 2\\practice 2\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|solutionrelative:practice 2\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|c:\\users\\divya\\downloads\\practice 2\\practice 2\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|solutionrelative:practice 2\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7D9F2481-F333-99F6-3D21-D29556E44041}|Practice 2\\Practice 2.csproj|c:\\users\\divya\\downloads\\practice 2\\practice 2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -46,11 +46,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": ".gitignore",
               "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice 2\\Practice 2\\.gitignore",
               "RelativeDocumentMoniker": "Practice 2\\.gitignore",
@@ -58,8 +58,7 @@
               "RelativeToolTip": "Practice 2\\.gitignore",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-07-26T12:38:06.871Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-26T12:38:06.871Z"
             },
             {
               "$type": "Document",
@@ -69,13 +68,14 @@
               "RelativeDocumentMoniker": "Practice 2\\Views\\Auth\\Register.cshtml",
               "ToolTip": "C:\\Users\\divya\\Downloads\\Practice 2\\Practice 2\\Views\\Auth\\Register.cshtml",
               "RelativeToolTip": "Practice 2\\Views\\Auth\\Register.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACMAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-25T18:34:29.651Z"
+              "WhenOpened": "2026-07-25T18:34:29.651Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "RegisterDto.cs",
               "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice 2\\Practice 2\\DTO\\RegisterDto.cs",
               "RelativeDocumentMoniker": "Practice 2\\DTO\\RegisterDto.cs",
@@ -83,19 +83,21 @@
               "RelativeToolTip": "Practice 2\\DTO\\RegisterDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-25T15:24:41.367Z"
+              "WhenOpened": "2026-07-25T15:24:41.367Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\Users\\divya\\Downloads\\Practice 2\\Practice 2\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "Practice 2\\Controllers\\AuthController.cs",
               "ToolTip": "C:\\Users\\divya\\Downloads\\Practice 2\\Practice 2\\Controllers\\AuthController.cs",
               "RelativeToolTip": "Practice 2\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCEAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-25T13:07:58.545Z"
+              "WhenOpened": "2026-07-25T13:07:58.545Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",

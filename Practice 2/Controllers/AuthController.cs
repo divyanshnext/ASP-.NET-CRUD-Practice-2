@@ -1,5 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Practice_2.Data;
+using Practice_2.DTO;
+using Practice_2.Models;
 
 namespace Practice_2.Controllers
 {
@@ -17,6 +19,20 @@ namespace Practice_2.Controllers
             return View();
         }
 
+        [HttpPost]
+        public IActionResult Register(RegisterDto dto)
+        {
+            var user = new User
+            {
+                Username = dto.Username,
+                Email = dto.Email,
+                Password = dto.Password
+            };
+
+            _context.Users.Add(user);
+            _context.SaveChanges();
+            return RedirectToAction("Login");
+        }
 
     }
 }
