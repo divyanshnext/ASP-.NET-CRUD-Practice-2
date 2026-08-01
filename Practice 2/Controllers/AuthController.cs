@@ -11,16 +11,16 @@ namespace Practice_2.Controllers
 
         public AuthController(AppDbContext context)
         {
-            _context = context;
+            _context = context; // Constructor dependency injection to get the instance of AppDbContext
         }
 
-        public IActionResult Register()
+        public IActionResult Register() // this is a Get Action
         {
             return View();
         }
 
         [HttpPost]
-        public IActionResult Register(RegisterDto dto)
+        public IActionResult Register(RegisterDto dto) // this is a Post Action
         {
             var user = new User
             {
@@ -34,5 +34,21 @@ namespace Practice_2.Controllers
             return RedirectToAction("Login");
         }
 
+        public IActionResult Login() // this is a Get Action
+        {
+            return View();
+        }
+
+        [HttpPost]
+        public IActionResult Login(LoginDto dto)
+        {
+            var user = _context.Users.FirstOrDefault(x => x.Email == dto.Email && x.Password == dto.Password);
+            if(user == null)
+            {
+                return Content("Email ID or Password is incorrect");
+            }
+            return RedirectToAction("Index", "Dashboard");
+
+        }
     }
 }
