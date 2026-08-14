@@ -1,5 +1,7 @@
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Practice_2.Data;
+using Practice_2.Models;
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -21,6 +23,8 @@ builder.Services.AddAuthentication(options =>
 {
     options.LoginPath = "/Auth/Login";
 });
+
+builder.Services.AddScoped<IPasswordHasher<User>, PasswordHasher < User >> ();
 
 var app = builder.Build();
 

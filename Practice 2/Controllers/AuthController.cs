@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Practice_2.Data;
 using Practice_2.DTO;
@@ -10,10 +11,12 @@ namespace Practice_2.Controllers
     public class AuthController : Controller
     {
         private readonly AppDbContext _context; //Underscore for _context is just a naming convention for private fields
+        private readonly IPasswordHasher<User> _passwordHasher;
 
-        public AuthController(AppDbContext context)
+        public AuthController(AppDbContext context, IPasswordHasher<User> passwordHasher)
         {
             _context = context; // Constructor dependency injection to get the instance of AppDbContext
+            _passwordHasher = passwordHasher;
         }
 
         public IActionResult Register() // this is a Get Action
@@ -40,8 +43,9 @@ namespace Practice_2.Controllers
             {
                 Username = dto.Username,
                 Email = dto.Email,
-                Password = dto.Password
+                //Password = dto.Password
             };
+            user.Password = _passwordHasher.HashPassword(user, dto.Password); // Hash the password before storing it
 
             _context.Users.Add(user);
             _context.SaveChanges();
@@ -56,8 +60,14 @@ namespace Practice_2.Controllers
         [HttpPost]
         public async Task<IActionResult> Login(LoginDto dto)
         {
-            var user = _context.Users.FirstOrDefault(x => x.Email == dto.Email && x.Password == dto.Password);
+            var user = _context.Users.FirstOrDefault(x => x.Email == dto.Email);
             if(user == null)
+            {
+                return Content("Email ID or Password is incorrect");
+            }
+            var passwordResult = _passwordHasher.VerifyHashedPassword(user, user.Password, dto.Password);
+
+            if(passwordResult == PasswordVerificationResult.Failed)
             {
                 return Content("Email ID or Password is incorrect");
             }
@@ -69,7 +79,7 @@ namespace Practice_2.Controllers
                 new Claim(ClaimTypes.Email, user.Email)
             };
 
-            var identity = new ClaimsIdentity(claims, "myCookieAuth");
+            var identity = new ClaimsIdentity(claims, "MyCookieAuth");
 
             var principal = new ClaimsPrincipal(identity);
 
